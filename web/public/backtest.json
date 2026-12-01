@@ -1,16 +1,16 @@
 {
   "summary": {
     "initial_capital": 1000000.0,
-    "final_value": 1475529.52,
-    "total_return": 0.4755,
-    "annual_return": 0.1433,
+    "final_value": 1468566.19,
+    "total_return": 0.4686,
+    "annual_return": 0.1411,
     "max_drawdown": -0.2353,
     "max_drawdown_date": "2026-10-22",
-    "sharpe_ratio": 0.73,
-    "trading_days": 703,
+    "sharpe_ratio": 0.72,
+    "trading_days": 704,
     "period": {
       "start": "2024-01-02",
-      "end": "2026-11-27"
+      "end": "2026-11-30"
     }
   },
   "chart_data": [
@@ -4210,27 +4210,33 @@
     },
     {
       "date": "2026-11-24",
-      "value": 1467526.65,
-      "cum_return": 0.4675,
+      "value": 1467615.22,
+      "cum_return": 0.4676,
       "drawdown": -0.2239
     },
     {
       "date": "2026-11-25",
-      "value": 1467858.09,
-      "cum_return": 0.4679,
-      "drawdown": -0.2238
+      "value": 1467988.72,
+      "cum_return": 0.468,
+      "drawdown": -0.2237
     },
     {
       "date": "2026-11-26",
-      "value": 1466104.6,
-      "cum_return": 0.4661,
+      "value": 1466163.75,
+      "cum_return": 0.4662,
       "drawdown": -0.2247
     },
     {
       "date": "2026-11-27",
-      "value": 1475529.52,
-      "cum_return": 0.4755,
+      "value": 1475553.2,
+      "cum_return": 0.4756,
       "drawdown": -0.2197
+    },
+    {
+      "date": "2026-11-30",
+      "value": 1468566.19,
+      "cum_return": 0.4686,
+      "drawdown": -0.2234
     }
   ],
   "benchmarks": {
@@ -8431,53 +8437,59 @@
       },
       {
         "date": "2026-11-24",
-        "strategy": 0.4675,
+        "strategy": 0.4676,
         "equal_weight_all": 0.1944,
         "hs300": 0.168
       },
       {
         "date": "2026-11-25",
-        "strategy": 0.4679,
+        "strategy": 0.468,
         "equal_weight_all": 0.1679,
         "hs300": 0.1497
       },
       {
         "date": "2026-11-26",
-        "strategy": 0.4661,
+        "strategy": 0.4662,
         "equal_weight_all": 0.1642,
         "hs300": 0.1465
       },
       {
         "date": "2026-11-27",
-        "strategy": 0.4755,
+        "strategy": 0.4756,
         "equal_weight_all": 0.2291,
         "hs300": 0.2053
+      },
+      {
+        "date": "2026-11-30",
+        "strategy": 0.4686,
+        "equal_weight_all": 0.2534,
+        "hs300": 0.2114
       }
     ],
     "summary": {
       "equal_weight_all": {
-        "final_value": 1229100.03,
-        "total_return": 0.2291,
-        "annual_return": 0.0736,
+        "final_value": 1253428.96,
+        "total_return": 0.2534,
+        "annual_return": 0.0806,
         "max_drawdown": -0.2139,
-        "sharpe_ratio": 0.46
+        "sharpe_ratio": 0.49
       },
       "hs300": {
-        "final_value": 1205328.7,
-        "total_return": 0.2053,
-        "annual_return": 0.0664,
+        "final_value": 1211410.37,
+        "total_return": 0.2114,
+        "annual_return": 0.0681,
         "max_drawdown": -0.2224,
-        "sharpe_ratio": 0.45
+        "sharpe_ratio": 0.46
       }
     }
   },
   "metadata": {
     "schema_version": 1,
     "source": "scripts/backtest_baostock.py",
-    "generated_at": "2026-11-28 01:51:33",
+    "generated_at": "2026-12-01 08:54:11",
     "git": {
-      "commit": "7637440d697768080dc6d3805aa4e7786d713e78",
-      "commit_short": "7637440d",
+      "commit": "a29c2a4064e828d79148310f93a1b146ad060d2e",
+      "commit_short": "a29c2a40",
       "branch": "main",
       "dirty": true
     },
@@ -8551,19 +8563,19 @@
     "scoring_mode": "fixed",
     "requested_period": {
       "start": "20240101",
-      "end": "20261128"
+      "end": "20261201"
     },
     "actual_period": {
       "start": "2024-01-02",
-      "end": "2026-11-27"
+      "end": "2026-11-30"
     },
-    "trading_days": 703,
+    "trading_days": 704,
     "summary": {
-      "final_value": 1475529.52,
-      "total_return": 0.47553,
-      "annual_return": 0.14334,
+      "final_value": 1468566.19,
+      "total_return": 0.468566,
+      "annual_return": 0.141053,
       "max_drawdown": -0.235336,
-      "sharpe": 0.726161
+      "sharpe": 0.718149
     }
   }
 }

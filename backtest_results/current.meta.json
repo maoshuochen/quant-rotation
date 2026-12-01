@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "source": "scripts/backtest_baostock.py",
-  "generated_at": "2026-11-28 01:51:33",
+  "generated_at": "2026-12-01 08:54:11",
   "git": {
-    "commit": "7637440d697768080dc6d3805aa4e7786d713e78",
-    "commit_short": "7637440d",
+    "commit": "a29c2a4064e828d79148310f93a1b146ad060d2e",
+    "commit_short": "a29c2a40",
     "branch": "main",
     "dirty": true
   },
@@ -78,18 +78,18 @@
   "scoring_mode": "fixed",
   "requested_period": {
     "start": "20240101",
-    "end": "20261128"
+    "end": "20261201"
   },
   "actual_period": {
     "start": "2024-01-02",
-    "end": "2026-11-27"
+    "end": "2026-11-30"
   },
-  "trading_days": 703,
+  "trading_days": 704,
   "summary": {
-    "final_value": 1475529.52,
-    "total_return": 0.47553,
-    "annual_return": 0.14334,
+    "final_value": 1468566.19,
+    "total_return": 0.468566,
+    "annual_return": 0.141053,
     "max_drawdown": -0.235336,
-    "sharpe": 0.726161
+    "sharpe": 0.718149
   }
 }
