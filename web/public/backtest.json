@@ -1,16 +1,16 @@
 {
   "summary": {
     "initial_capital": 1000000.0,
-    "final_value": 1468566.19,
-    "total_return": 0.4686,
-    "annual_return": 0.1411,
+    "final_value": 1474785.26,
+    "total_return": 0.4748,
+    "annual_return": 0.1424,
     "max_drawdown": -0.2353,
     "max_drawdown_date": "2026-10-22",
     "sharpe_ratio": 0.72,
-    "trading_days": 704,
+    "trading_days": 706,
     "period": {
       "start": "2024-01-02",
-      "end": "2026-11-30"
+      "end": "2026-12-02"
     }
   },
   "chart_data": [
@@ -4237,6 +4237,18 @@
       "value": 1468566.19,
       "cum_return": 0.4686,
       "drawdown": -0.2234
+    },
+    {
+      "date": "2026-12-01",
+      "value": 1471765.79,
+      "cum_return": 0.4718,
+      "drawdown": -0.2217
+    },
+    {
+      "date": "2026-12-02",
+      "value": 1474785.26,
+      "cum_return": 0.4748,
+      "drawdown": -0.2201
     }
   ],
   "benchmarks": {
@@ -8464,32 +8476,44 @@
         "strategy": 0.4686,
         "equal_weight_all": 0.2534,
         "hs300": 0.2114
+      },
+      {
+        "date": "2026-12-01",
+        "strategy": 0.4718,
+        "equal_weight_all": 0.2429,
+        "hs300": 0.2045
+      },
+      {
+        "date": "2026-12-02",
+        "strategy": 0.4748,
+        "equal_weight_all": 0.2496,
+        "hs300": 0.2021
       }
     ],
     "summary": {
       "equal_weight_all": {
-        "final_value": 1253428.96,
-        "total_return": 0.2534,
-        "annual_return": 0.0806,
+        "final_value": 1249564.24,
+        "total_return": 0.2496,
+        "annual_return": 0.0793,
         "max_drawdown": -0.2139,
-        "sharpe_ratio": 0.49
+        "sharpe_ratio": 0.48
       },
       "hs300": {
-        "final_value": 1211410.37,
-        "total_return": 0.2114,
-        "annual_return": 0.0681,
+        "final_value": 1202143.06,
+        "total_return": 0.2021,
+        "annual_return": 0.0651,
         "max_drawdown": -0.2224,
-        "sharpe_ratio": 0.46
+        "sharpe_ratio": 0.44
       }
     }
   },
   "metadata": {
     "schema_version": 1,
     "source": "scripts/backtest_baostock.py",
-    "generated_at": "2026-12-01 08:54:11",
+    "generated_at": "2026-12-02 15:32:27",
     "git": {
-      "commit": "a29c2a4064e828d79148310f93a1b146ad060d2e",
-      "commit_short": "a29c2a40",
+      "commit": "2c172e39296cce992bbdc44eeb24315923ef83e9",
+      "commit_short": "2c172e39",
       "branch": "main",
       "dirty": true
     },
@@ -8563,19 +8587,19 @@
     "scoring_mode": "fixed",
     "requested_period": {
       "start": "20240101",
-      "end": "20261201"
+      "end": "20261202"
     },
     "actual_period": {
       "start": "2024-01-02",
-      "end": "2026-11-30"
+      "end": "2026-12-02"
     },
-    "trading_days": 704,
+    "trading_days": 706,
     "summary": {
-      "final_value": 1468566.19,
-      "total_return": 0.468566,
-      "annual_return": 0.141053,
+      "final_value": 1474785.26,
+      "total_return": 0.474785,
+      "annual_return": 0.142424,
       "max_drawdown": -0.235336,
-      "sharpe": 0.718149
+      "sharpe": 0.723766
     }
   }
 }
