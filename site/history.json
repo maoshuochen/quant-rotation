@@ -1,6 +1,66 @@
 {
   "history": [
     {
+      "date": "2026-12-07",
+      "holdings": [
+        {
+          "code": "399997.SZ",
+          "name": "白酒指数",
+          "etf": "512690",
+          "rank": 1,
+          "score": 0.6021,
+          "factors": {
+            "price_strength": 0.7678,
+            "flow": 0.4845
+          }
+        },
+        {
+          "code": "399986.SZ",
+          "name": "银行指数",
+          "etf": "512800",
+          "rank": 2,
+          "score": 0.5869,
+          "factors": {
+            "price_strength": 0.6451,
+            "flow": 0.5456
+          }
+        },
+        {
+          "code": "000932.CSI",
+          "name": "消费指数",
+          "etf": "159928",
+          "rank": 3,
+          "score": 0.5566,
+          "factors": {
+            "price_strength": 0.7086,
+            "flow": 0.4487
+          }
+        },
+        {
+          "code": "990001.SSI",
+          "name": "半导体指数",
+          "etf": "512480",
+          "rank": 4,
+          "score": 0.4953,
+          "factors": {
+            "price_strength": 0.3732,
+            "flow": 0.5819
+          }
+        },
+        {
+          "code": "000688.SH",
+          "name": "科创 50",
+          "etf": "588000",
+          "rank": 5,
+          "score": 0.4848,
+          "factors": {
+            "price_strength": 0.4147,
+            "flow": 0.5346
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-11-30",
       "holdings": [
         {
@@ -719,67 +779,7 @@
           }
         }
       ]
-    },
-    {
-      "date": "2026-09-07",
-      "holdings": [
-        {
-          "code": "000992.CSI",
-          "name": "金融指数",
-          "etf": "510230",
-          "rank": 1,
-          "score": 0.4591,
-          "factors": {
-            "price_strength": 0.5793,
-            "flow": 0.3738
-          }
-        },
-        {
-          "code": "399990.SZ",
-          "name": "煤炭指数",
-          "etf": "515220",
-          "rank": 2,
-          "score": 0.4452,
-          "factors": {
-            "price_strength": 0.5886,
-            "flow": 0.3434
-          }
-        },
-        {
-          "code": "399975.SZ",
-          "name": "证券指数",
-          "etf": "512000",
-          "rank": 3,
-          "score": 0.4388,
-          "factors": {
-            "price_strength": 0.5106,
-            "flow": 0.3878
-          }
-        },
-        {
-          "code": "399986.SZ",
-          "name": "银行指数",
-          "etf": "512800",
-          "rank": 4,
-          "score": 0.4289,
-          "factors": {
-            "price_strength": 0.6135,
-            "flow": 0.2979
-          }
-        },
-        {
-          "code": "399967.SZ",
-          "name": "军工指数",
-          "etf": "512660",
-          "rank": 5,
-          "score": 0.3749,
-          "factors": {
-            "price_strength": 0.4162,
-            "flow": 0.3456
-          }
-        }
-      ]
     }
   ],
-  "update_time": "2026-12-05 01:40"
+  "update_time": "2026-12-08 06:24"
 }
