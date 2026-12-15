@@ -1,16 +1,16 @@
 {
   "summary": {
     "initial_capital": 1000000.0,
-    "final_value": 1434097.34,
-    "total_return": 0.4341,
-    "annual_return": 0.1304,
+    "final_value": 1419974.05,
+    "total_return": 0.42,
+    "annual_return": 0.1261,
     "max_drawdown": -0.2501,
     "max_drawdown_date": "2026-12-07",
-    "sharpe_ratio": 0.67,
-    "trading_days": 713,
+    "sharpe_ratio": 0.66,
+    "trading_days": 715,
     "period": {
       "start": "2024-01-02",
-      "end": "2026-12-11"
+      "end": "2026-12-15"
     }
   },
   "chart_data": [
@@ -4270,27 +4270,39 @@
     },
     {
       "date": "2026-12-08",
-      "value": 1441029.02,
-      "cum_return": 0.441,
-      "drawdown": -0.238
+      "value": 1429123.63,
+      "cum_return": 0.4291,
+      "drawdown": -0.2443
     },
     {
       "date": "2026-12-09",
-      "value": 1435787.88,
-      "cum_return": 0.4358,
-      "drawdown": -0.2407
+      "value": 1430740.63,
+      "cum_return": 0.4307,
+      "drawdown": -0.2434
     },
     {
       "date": "2026-12-10",
-      "value": 1447077.95,
-      "cum_return": 0.4471,
-      "drawdown": -0.2348
+      "value": 1449704.54,
+      "cum_return": 0.4497,
+      "drawdown": -0.2334
     },
     {
       "date": "2026-12-11",
-      "value": 1434097.34,
-      "cum_return": 0.4341,
-      "drawdown": -0.2416
+      "value": 1428868.57,
+      "cum_return": 0.4289,
+      "drawdown": -0.2444
+    },
+    {
+      "date": "2026-12-14",
+      "value": 1421493.9,
+      "cum_return": 0.4215,
+      "drawdown": -0.2483
+    },
+    {
+      "date": "2026-12-15",
+      "value": 1419974.05,
+      "cum_return": 0.42,
+      "drawdown": -0.2491
     }
   ],
   "benchmarks": {
@@ -8551,41 +8563,53 @@
       },
       {
         "date": "2026-12-08",
-        "strategy": 0.441,
+        "strategy": 0.4291,
         "equal_weight_all": 0.2417,
         "hs300": 0.1839
       },
       {
         "date": "2026-12-09",
-        "strategy": 0.4358,
+        "strategy": 0.4307,
         "equal_weight_all": 0.2357,
         "hs300": 0.1784
       },
       {
         "date": "2026-12-10",
-        "strategy": 0.4471,
+        "strategy": 0.4497,
         "equal_weight_all": 0.247,
         "hs300": 0.1853
       },
       {
         "date": "2026-12-11",
-        "strategy": 0.4341,
+        "strategy": 0.4289,
         "equal_weight_all": 0.2349,
         "hs300": 0.1778
+      },
+      {
+        "date": "2026-12-14",
+        "strategy": 0.4215,
+        "equal_weight_all": 0.238,
+        "hs300": 0.1787
+      },
+      {
+        "date": "2026-12-15",
+        "strategy": 0.42,
+        "equal_weight_all": 0.2364,
+        "hs300": 0.1772
       }
     ],
     "summary": {
       "equal_weight_all": {
-        "final_value": 1234934.55,
-        "total_return": 0.2349,
-        "annual_return": 0.0743,
+        "final_value": 1236377.94,
+        "total_return": 0.2364,
+        "annual_return": 0.0745,
         "max_drawdown": -0.2139,
         "sharpe_ratio": 0.46
       },
       "hs300": {
-        "final_value": 1177816.39,
-        "total_return": 0.1778,
-        "annual_return": 0.0572,
+        "final_value": 1177237.19,
+        "total_return": 0.1772,
+        "annual_return": 0.0568,
         "max_drawdown": -0.2224,
         "sharpe_ratio": 0.4
       }
@@ -8594,10 +8618,10 @@
   "metadata": {
     "schema_version": 1,
     "source": "scripts/backtest_baostock.py",
-    "generated_at": "2026-12-12 10:03:46",
+    "generated_at": "2026-12-15 14:37:20",
     "git": {
-      "commit": "e4c426e8fd4d68a659ad1b7f450114febb058b2b",
-      "commit_short": "e4c426e8",
+      "commit": "78df2e9adce98bf7c718fb922518d5219aeafa12",
+      "commit_short": "78df2e9a",
       "branch": "main",
       "dirty": true
     },
@@ -8671,19 +8695,19 @@
     "scoring_mode": "fixed",
     "requested_period": {
       "start": "20240101",
-      "end": "20261212"
+      "end": "20261215"
     },
     "actual_period": {
       "start": "2024-01-02",
-      "end": "2026-12-11"
+      "end": "2026-12-15"
     },
-    "trading_days": 713,
+    "trading_days": 715,
     "summary": {
-      "final_value": 1434097.34,
-      "total_return": 0.434097,
-      "annual_return": 0.130351,
+      "final_value": 1419974.05,
+      "total_return": 0.419974,
+      "annual_return": 0.126058,
       "max_drawdown": -0.250135,
-      "sharpe": 0.67484
+      "sharpe": 0.658396
     }
   }
 }
