@@ -1164,7 +1164,7 @@
     ]
   },
   "strategy_summary": {
-    "updated_at": "2026-12-15 14:37",
+    "updated_at": "2026-12-16 08:54",
     "decision": {
       "headline": "本周主结论：白酒指数、中证 1000、消费指数 为当前优先观察方向。",
       "execution_message": "当前无新增调仓动作，继续跟踪 白酒指数、中证 1000、消费指数。",
@@ -1259,15 +1259,15 @@
     ]
   },
   "metadata": {
-    "generated_at": "2026-12-15 14:37",
+    "generated_at": "2026-12-16 08:54",
     "strategy_signature": "48b120cd4234d5012f61b605b5b2da386f3f2e163ca5705a44eb98d9cd05f3da",
     "backtest": {
       "schema_version": 1,
       "source": "scripts/backtest_baostock.py",
-      "generated_at": "2026-12-15 14:37:20",
+      "generated_at": "2026-12-16 08:54:50",
       "git": {
-        "commit": "78df2e9adce98bf7c718fb922518d5219aeafa12",
-        "commit_short": "78df2e9a",
+        "commit": "7670afe40e80109bf6b1974df6c189e96a35a887",
+        "commit_short": "7670afe4",
         "branch": "main",
         "dirty": true
       },
@@ -1341,7 +1341,7 @@
       "scoring_mode": "fixed",
       "requested_period": {
         "start": "20240101",
-        "end": "20261215"
+        "end": "20261216"
       },
       "actual_period": {
         "start": "2024-01-02",
@@ -1377,5 +1377,5 @@
     "lookback_pe": 2520,
     "momentum_window": 126
   },
-  "update_time": "2026-12-15 14:37"
+  "update_time": "2026-12-16 08:54"
 }
