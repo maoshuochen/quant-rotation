@@ -1,16 +1,16 @@
 {
   "summary": {
     "initial_capital": 1000000.0,
-    "final_value": 1363673.15,
-    "total_return": 0.3637,
-    "annual_return": 0.1099,
+    "final_value": 1368677.31,
+    "total_return": 0.3687,
+    "annual_return": 0.1111,
     "max_drawdown": -0.2789,
     "max_drawdown_date": "2026-12-23",
-    "sharpe_ratio": 0.59,
-    "trading_days": 721,
+    "sharpe_ratio": 0.6,
+    "trading_days": 722,
     "period": {
       "start": "2024-01-02",
-      "end": "2026-12-23"
+      "end": "2026-12-24"
     }
   },
   "chart_data": [
@@ -4339,6 +4339,12 @@
       "value": 1363673.15,
       "cum_return": 0.3637,
       "drawdown": -0.2789
+    },
+    {
+      "date": "2026-12-24",
+      "value": 1368677.31,
+      "cum_return": 0.3687,
+      "drawdown": -0.2762
     }
   ],
   "benchmarks": {
@@ -8668,20 +8674,26 @@
         "strategy": 0.3637,
         "equal_weight_all": 0.2135,
         "hs300": 0.1593
+      },
+      {
+        "date": "2026-12-24",
+        "strategy": 0.3687,
+        "equal_weight_all": 0.2136,
+        "hs300": 0.1602
       }
     ],
     "summary": {
       "equal_weight_all": {
-        "final_value": 1213452.06,
-        "total_return": 0.2135,
+        "final_value": 1213596.54,
+        "total_return": 0.2136,
         "annual_return": 0.0672,
         "max_drawdown": -0.2139,
         "sharpe_ratio": 0.43
       },
       "hs300": {
-        "final_value": 1159281.78,
-        "total_return": 0.1593,
-        "annual_return": 0.0509,
+        "final_value": 1160150.59,
+        "total_return": 0.1602,
+        "annual_return": 0.0511,
         "max_drawdown": -0.2224,
         "sharpe_ratio": 0.37
       }
@@ -8690,10 +8702,10 @@
   "metadata": {
     "schema_version": 1,
     "source": "scripts/backtest_baostock.py",
-    "generated_at": "2026-12-23 23:41:46",
+    "generated_at": "2026-12-24 23:24:18",
     "git": {
-      "commit": "b3ea8115000d59ad23cdb517d0f5007b0e0bc267",
-      "commit_short": "b3ea8115",
+      "commit": "94cd3f58b47e5f573a8d960a011bc4b779330b04",
+      "commit_short": "94cd3f58",
       "branch": "main",
       "dirty": true
     },
@@ -8767,19 +8779,19 @@
     "scoring_mode": "fixed",
     "requested_period": {
       "start": "20240101",
-      "end": "20261223"
+      "end": "20261224"
     },
     "actual_period": {
       "start": "2024-01-02",
-      "end": "2026-12-23"
+      "end": "2026-12-24"
     },
-    "trading_days": 721,
+    "trading_days": 722,
     "summary": {
-      "final_value": 1363673.15,
-      "total_return": 0.363673,
-      "annual_return": 0.109879,
+      "final_value": 1368677.31,
+      "total_return": 0.368677,
+      "annual_return": 0.111138,
       "max_drawdown": -0.278868,
-      "sharpe": 0.592202
+      "sharpe": 0.597439
     }
   }
 }
