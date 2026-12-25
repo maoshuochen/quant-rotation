@@ -5,20 +5,20 @@
       "name": "白酒指数",
       "etf": "512690",
       "rank": 1,
-      "score": 0.7082,
+      "score": 0.7461,
       "factors": {
-        "price_strength": 0.707,
-        "flow": 0.709
+        "price_strength": 0.7166,
+        "flow": 0.7669
       },
       "attribution": {
-        "momentum_6m_return": 17.87,
-        "momentum_1m_return": 7.79,
-        "volatility_annual": 26.28,
+        "momentum_6m_return": 20.55,
+        "momentum_1m_return": 9.36,
+        "volatility_annual": 26.27,
         "trend_breakdown": {
-          "price_vs_ma20": 0.5504,
-          "price_vs_ma60": 0.7758,
-          "ma20_vs_ma60": 0.7883,
-          "ma20_slope": 0.9013
+          "price_vs_ma20": 0.5542,
+          "price_vs_ma60": 0.7841,
+          "ma20_vs_ma60": 0.795,
+          "ma20_slope": 0.8905
         },
         "trend_weights": {
           "price_vs_ma20": 0.4,
@@ -26,26 +26,26 @@
           "ma20_vs_ma60": 0.2,
           "ma20_slope": 0.05
         },
-        "price_vs_ma20": 0.81,
-        "price_vs_ma60": 6.62,
+        "price_vs_ma20": 0.87,
+        "price_vs_ma60": 6.82,
         "ma20_above_ma60": true,
-        "ma20_vs_ma60": 5.77,
-        "ma20_slope_10d": 4.01,
+        "ma20_vs_ma60": 5.9,
+        "ma20_slope_10d": 3.91,
         "trend_overextension_penalty": 0.0,
-        "value_percentile": 56.75,
+        "value_percentile": 58.33,
         "value_assessment": "合理",
         "current_pe": null,
         "flow_breakdown": {
-          "amount_trend": 0.7128,
+          "amount_trend": 0.7956,
           "flow_intensity": 0.7
         },
         "flow_weights": {
           "amount_trend": 0.7,
           "flow_intensity": 0.3
         },
-        "relative_return": 25.47,
-        "index_return": 14.95,
-        "benchmark_return": -10.52,
+        "relative_return": 25.38,
+        "index_return": 16.01,
+        "benchmark_return": -9.37,
         "rs_lookback_days": 60
       }
     },
@@ -54,20 +54,20 @@
       "name": "消费指数",
       "etf": "159928",
       "rank": 2,
-      "score": 0.5973,
+      "score": 0.6585,
       "factors": {
-        "price_strength": 0.6639,
-        "flow": 0.55
+        "price_strength": 0.6712,
+        "flow": 0.6495
       },
       "attribution": {
-        "momentum_6m_return": 17.16,
-        "momentum_1m_return": 3.22,
-        "volatility_annual": 21.09,
+        "momentum_6m_return": 19.03,
+        "momentum_1m_return": 5.05,
+        "volatility_annual": 21.08,
         "trend_breakdown": {
-          "price_vs_ma20": 0.5,
-          "price_vs_ma60": 0.6815,
-          "ma20_vs_ma60": 0.7178,
-          "ma20_slope": 0.7077
+          "price_vs_ma20": 0.5116,
+          "price_vs_ma60": 0.6909,
+          "ma20_vs_ma60": 0.7194,
+          "ma20_slope": 0.6986
         },
         "trend_weights": {
           "price_vs_ma20": 0.4,
@@ -75,75 +75,26 @@
           "ma20_vs_ma60": 0.2,
           "ma20_slope": 0.05
         },
-        "price_vs_ma20": 0.0,
-        "price_vs_ma60": 4.36,
+        "price_vs_ma20": 0.19,
+        "price_vs_ma60": 4.58,
         "ma20_above_ma60": true,
-        "ma20_vs_ma60": 4.36,
-        "ma20_slope_10d": 2.08,
+        "ma20_vs_ma60": 4.39,
+        "ma20_slope_10d": 1.99,
         "trend_overextension_penalty": 0.0,
-        "value_percentile": 56.35,
+        "value_percentile": 57.54,
         "value_assessment": "合理",
         "current_pe": null,
         "flow_breakdown": {
-          "amount_trend": 0.5995,
+          "amount_trend": 0.6493,
           "flow_intensity": 0.65
         },
         "flow_weights": {
           "amount_trend": 0.7,
           "flow_intensity": 0.3
         },
-        "relative_return": 22.75,
-        "index_return": 12.23,
-        "benchmark_return": -10.52,
-        "rs_lookback_days": 60
-      }
-    },
-    {
-      "code": "399965.SZ",
-      "name": "恒生指数",
-      "etf": "159920",
-      "rank": 3,
-      "score": 0.4526,
-      "factors": {
-        "price_strength": 0.4876,
-        "flow": 0.4277
-      },
-      "attribution": {
-        "momentum_6m_return": -2.06,
-        "momentum_1m_return": 3.82,
-        "volatility_annual": 20.62,
-        "trend_breakdown": {
-          "price_vs_ma20": 0.5987,
-          "price_vs_ma60": 0.4147,
-          "ma20_vs_ma60": 0.3215,
-          "ma20_slope": 0.4069
-        },
-        "trend_weights": {
-          "price_vs_ma20": 0.4,
-          "price_vs_ma60": 0.35,
-          "ma20_vs_ma60": 0.2,
-          "ma20_slope": 0.05
-        },
-        "price_vs_ma20": 1.58,
-        "price_vs_ma60": -2.05,
-        "ma20_above_ma60": false,
-        "ma20_vs_ma60": -3.57,
-        "ma20_slope_10d": -0.93,
-        "trend_overextension_penalty": 0.0,
-        "value_percentile": 9.52,
-        "value_assessment": "低估",
-        "current_pe": null,
-        "flow_breakdown": {
-          "amount_trend": 0.3408,
-          "flow_intensity": 0.55
-        },
-        "flow_weights": {
-          "amount_trend": 0.7,
-          "flow_intensity": 0.3
-        },
-        "relative_return": 2.4,
-        "index_return": -8.12,
-        "benchmark_return": -10.52,
+        "relative_return": 22.23,
+        "index_return": 12.87,
+        "benchmark_return": -9.37,
         "rs_lookback_days": 60
       }
     },
@@ -151,21 +102,21 @@
       "code": "399990.SZ",
       "name": "煤炭指数",
       "etf": "515220",
-      "rank": 4,
-      "score": 0.4502,
+      "rank": 3,
+      "score": 0.4457,
       "factors": {
-        "price_strength": 0.5507,
-        "flow": 0.379
+        "price_strength": 0.5379,
+        "flow": 0.3803
       },
       "attribution": {
-        "momentum_6m_return": 5.5,
-        "momentum_1m_return": 6.66,
-        "volatility_annual": 26.73,
+        "momentum_6m_return": 7.76,
+        "momentum_1m_return": 3.35,
+        "volatility_annual": 26.72,
         "trend_breakdown": {
-          "price_vs_ma20": 0.63,
-          "price_vs_ma60": 0.504,
-          "ma20_vs_ma60": 0.4028,
-          "ma20_slope": 0.6978
+          "price_vs_ma20": 0.5666,
+          "price_vs_ma60": 0.4734,
+          "ma20_vs_ma60": 0.4157,
+          "ma20_slope": 0.7138
         },
         "trend_weights": {
           "price_vs_ma20": 0.4,
@@ -173,26 +124,26 @@
           "ma20_vs_ma60": 0.2,
           "ma20_slope": 0.05
         },
-        "price_vs_ma20": 2.08,
-        "price_vs_ma60": 0.1,
+        "price_vs_ma20": 1.07,
+        "price_vs_ma60": -0.64,
         "ma20_above_ma60": false,
-        "ma20_vs_ma60": -1.94,
-        "ma20_slope_10d": 1.98,
+        "ma20_vs_ma60": -1.69,
+        "ma20_slope_10d": 2.14,
         "trend_overextension_penalty": 0.0,
-        "value_percentile": 48.02,
+        "value_percentile": 43.25,
         "value_assessment": "合理",
         "current_pe": null,
         "flow_breakdown": {
-          "amount_trend": 0.3766,
+          "amount_trend": 0.3792,
           "flow_intensity": 0.25
         },
         "flow_weights": {
           "amount_trend": 0.7,
           "flow_intensity": 0.3
         },
-        "relative_return": 5.7,
-        "index_return": -4.82,
-        "benchmark_return": -10.52,
+        "relative_return": 3.91,
+        "index_return": -5.46,
+        "benchmark_return": -9.37,
         "rs_lookback_days": 60
       }
     },
@@ -200,21 +151,21 @@
       "code": "000922.CSI",
       "name": "红利指数",
       "etf": "510880",
-      "rank": 5,
-      "score": 0.4363,
+      "rank": 4,
+      "score": 0.4309,
       "factors": {
-        "price_strength": 0.5946,
-        "flow": 0.324
+        "price_strength": 0.6046,
+        "flow": 0.3076
       },
       "attribution": {
-        "momentum_6m_return": 11.49,
-        "momentum_1m_return": 2.71,
-        "volatility_annual": 15.71,
+        "momentum_6m_return": 13.64,
+        "momentum_1m_return": 1.87,
+        "volatility_annual": 15.7,
         "trend_breakdown": {
-          "price_vs_ma20": 0.5641,
-          "price_vs_ma60": 0.5618,
-          "ma20_vs_ma60": 0.5227,
-          "ma20_slope": 0.5608
+          "price_vs_ma20": 0.5791,
+          "price_vs_ma60": 0.5742,
+          "ma20_vs_ma60": 0.5254,
+          "ma20_slope": 0.5662
         },
         "trend_weights": {
           "price_vs_ma20": 0.4,
@@ -222,26 +173,75 @@
           "ma20_vs_ma60": 0.2,
           "ma20_slope": 0.05
         },
-        "price_vs_ma20": 1.03,
-        "price_vs_ma60": 1.48,
+        "price_vs_ma20": 1.27,
+        "price_vs_ma60": 1.78,
         "ma20_above_ma60": true,
-        "ma20_vs_ma60": 0.45,
-        "ma20_slope_10d": 0.61,
+        "ma20_vs_ma60": 0.51,
+        "ma20_slope_10d": 0.66,
         "trend_overextension_penalty": 0.0,
-        "value_percentile": 95.63,
+        "value_percentile": 96.83,
         "value_assessment": "高估",
         "current_pe": null,
         "flow_breakdown": {
-          "amount_trend": 0.2915,
-          "flow_intensity": 0.4
+          "amount_trend": 0.2895,
+          "flow_intensity": 0.35
         },
         "flow_weights": {
           "amount_trend": 0.7,
           "flow_intensity": 0.3
         },
-        "relative_return": 13.53,
-        "index_return": 3.01,
-        "benchmark_return": -10.52,
+        "relative_return": 13.2,
+        "index_return": 3.83,
+        "benchmark_return": -9.37,
+        "rs_lookback_days": 60
+      }
+    },
+    {
+      "code": "399965.SZ",
+      "name": "恒生指数",
+      "etf": "159920",
+      "rank": 5,
+      "score": 0.4256,
+      "factors": {
+        "price_strength": 0.4855,
+        "flow": 0.3831
+      },
+      "attribution": {
+        "momentum_6m_return": -2.94,
+        "momentum_1m_return": 2.49,
+        "volatility_annual": 20.6,
+        "trend_breakdown": {
+          "price_vs_ma20": 0.6008,
+          "price_vs_ma60": 0.4236,
+          "ma20_vs_ma60": 0.3304,
+          "ma20_slope": 0.4406
+        },
+        "trend_weights": {
+          "price_vs_ma20": 0.4,
+          "price_vs_ma60": 0.35,
+          "ma20_vs_ma60": 0.2,
+          "ma20_slope": 0.05
+        },
+        "price_vs_ma20": 1.61,
+        "price_vs_ma60": -1.83,
+        "ma20_above_ma60": false,
+        "ma20_vs_ma60": -3.39,
+        "ma20_slope_10d": -0.59,
+        "trend_overextension_penalty": 0.0,
+        "value_percentile": 9.92,
+        "value_assessment": "低估",
+        "current_pe": null,
+        "flow_breakdown": {
+          "amount_trend": 0.2774,
+          "flow_intensity": 0.5
+        },
+        "flow_weights": {
+          "amount_trend": 0.7,
+          "flow_intensity": 0.3
+        },
+        "relative_return": 1.38,
+        "index_return": -7.99,
+        "benchmark_return": -9.37,
         "rs_lookback_days": 60
       }
     },
@@ -250,20 +250,20 @@
       "name": "银行指数",
       "etf": "512800",
       "rank": 6,
-      "score": 0.4361,
+      "score": 0.4167,
       "factors": {
-        "price_strength": 0.6271,
-        "flow": 0.3007
+        "price_strength": 0.6477,
+        "flow": 0.2528
       },
       "attribution": {
-        "momentum_6m_return": 16.13,
-        "momentum_1m_return": -1.36,
-        "volatility_annual": 16.2,
+        "momentum_6m_return": 19.09,
+        "momentum_1m_return": -1.24,
+        "volatility_annual": 16.19,
         "trend_breakdown": {
-          "price_vs_ma20": 0.5528,
-          "price_vs_ma60": 0.5988,
-          "ma20_vs_ma60": 0.5757,
-          "ma20_slope": 0.3885
+          "price_vs_ma20": 0.6006,
+          "price_vs_ma60": 0.6256,
+          "ma20_vs_ma60": 0.5691,
+          "ma20_slope": 0.3869
         },
         "trend_weights": {
           "price_vs_ma20": 0.4,
@@ -271,124 +271,26 @@
           "ma20_vs_ma60": 0.2,
           "ma20_slope": 0.05
         },
-        "price_vs_ma20": 0.84,
-        "price_vs_ma60": 2.37,
+        "price_vs_ma20": 1.61,
+        "price_vs_ma60": 3.01,
         "ma20_above_ma60": true,
-        "ma20_vs_ma60": 1.51,
-        "ma20_slope_10d": -1.11,
+        "ma20_vs_ma60": 1.38,
+        "ma20_slope_10d": -1.13,
         "trend_overextension_penalty": 0.0,
-        "value_percentile": 94.84,
+        "value_percentile": 96.43,
         "value_assessment": "高估",
         "current_pe": null,
         "flow_breakdown": {
-          "amount_trend": 0.2796,
-          "flow_intensity": 0.35
+          "amount_trend": 0.2325,
+          "flow_intensity": 0.3
         },
         "flow_weights": {
           "amount_trend": 0.7,
           "flow_intensity": 0.3
         },
-        "relative_return": 18.75,
-        "index_return": 8.22,
-        "benchmark_return": -10.52,
-        "rs_lookback_days": 60
-      }
-    },
-    {
-      "code": "000300.SH",
-      "name": "沪深 300",
-      "etf": "510300",
-      "rank": 7,
-      "score": 0.4226,
-      "factors": {
-        "price_strength": 0.3926,
-        "flow": 0.4439
-      },
-      "attribution": {
-        "momentum_6m_return": -20.13,
-        "momentum_1m_return": 1.06,
-        "volatility_annual": 17.63,
-        "trend_breakdown": {
-          "price_vs_ma20": 0.3789,
-          "price_vs_ma60": 0.3588,
-          "ma20_vs_ma60": 0.4259,
-          "ma20_slope": 0.5277
-        },
-        "trend_weights": {
-          "price_vs_ma20": 0.4,
-          "price_vs_ma60": 0.35,
-          "ma20_vs_ma60": 0.2,
-          "ma20_slope": 0.05
-        },
-        "price_vs_ma20": -1.94,
-        "price_vs_ma60": -3.39,
-        "ma20_above_ma60": false,
-        "ma20_vs_ma60": -1.48,
-        "ma20_slope_10d": 0.28,
-        "trend_overextension_penalty": 0.0,
-        "value_percentile": 1.19,
-        "value_assessment": "低估",
-        "current_pe": null,
-        "flow_breakdown": {
-          "amount_trend": 0.4199,
-          "flow_intensity": 0.5
-        },
-        "flow_weights": {
-          "amount_trend": 0.7,
-          "flow_intensity": 0.3
-        },
-        "relative_return": -0.75,
-        "index_return": -11.27,
-        "benchmark_return": -10.52,
-        "rs_lookback_days": 60
-      }
-    },
-    {
-      "code": "000933.CSI",
-      "name": "医药指数",
-      "etf": "512010",
-      "rank": 8,
-      "score": 0.3995,
-      "factors": {
-        "price_strength": 0.5893,
-        "flow": 0.2648
-      },
-      "attribution": {
-        "momentum_6m_return": 15.91,
-        "momentum_1m_return": 2.5,
-        "volatility_annual": 23.76,
-        "trend_breakdown": {
-          "price_vs_ma20": 0.4757,
-          "price_vs_ma60": 0.5317,
-          "ma20_vs_ma60": 0.5577,
-          "ma20_slope": 0.5943
-        },
-        "trend_weights": {
-          "price_vs_ma20": 0.4,
-          "price_vs_ma60": 0.35,
-          "ma20_vs_ma60": 0.2,
-          "ma20_slope": 0.05
-        },
-        "price_vs_ma20": -0.39,
-        "price_vs_ma60": 0.76,
-        "ma20_above_ma60": true,
-        "ma20_vs_ma60": 1.15,
-        "ma20_slope_10d": 0.94,
-        "trend_overextension_penalty": 0.0,
-        "value_percentile": 73.02,
-        "value_assessment": "高估",
-        "current_pe": null,
-        "flow_breakdown": {
-          "amount_trend": 0.2712,
-          "flow_intensity": 0.25
-        },
-        "flow_weights": {
-          "amount_trend": 0.7,
-          "flow_intensity": 0.3
-        },
-        "relative_return": 12.92,
-        "index_return": 2.4,
-        "benchmark_return": -10.52,
+        "relative_return": 18.95,
+        "index_return": 9.58,
+        "benchmark_return": -9.37,
         "rs_lookback_days": 60
       }
     },
@@ -396,21 +298,21 @@
       "code": "000992.CSI",
       "name": "金融指数",
       "etf": "510230",
-      "rank": 9,
-      "score": 0.3797,
+      "rank": 7,
+      "score": 0.3942,
       "factors": {
-        "price_strength": 0.5668,
-        "flow": 0.247
+        "price_strength": 0.6009,
+        "flow": 0.2476
       },
       "attribution": {
-        "momentum_6m_return": 7.44,
-        "momentum_1m_return": -1.56,
+        "momentum_6m_return": 11.18,
+        "momentum_1m_return": -0.32,
         "volatility_annual": 18.35,
         "trend_breakdown": {
-          "price_vs_ma20": 0.4923,
-          "price_vs_ma60": 0.5342,
-          "ma20_vs_ma60": 0.5472,
-          "ma20_slope": 0.3973
+          "price_vs_ma20": 0.5722,
+          "price_vs_ma60": 0.5829,
+          "ma20_vs_ma60": 0.5412,
+          "ma20_slope": 0.3901
         },
         "trend_weights": {
           "price_vs_ma20": 0.4,
@@ -418,26 +320,124 @@
           "ma20_vs_ma60": 0.2,
           "ma20_slope": 0.05
         },
-        "price_vs_ma20": -0.12,
-        "price_vs_ma60": 0.82,
+        "price_vs_ma20": 1.16,
+        "price_vs_ma60": 1.99,
         "ma20_above_ma60": true,
-        "ma20_vs_ma60": 0.94,
-        "ma20_slope_10d": -1.03,
+        "ma20_vs_ma60": 0.82,
+        "ma20_slope_10d": -1.1,
         "trend_overextension_penalty": 0.0,
-        "value_percentile": 79.37,
+        "value_percentile": 86.51,
         "value_assessment": "高估",
         "current_pe": null,
         "flow_breakdown": {
-          "amount_trend": 0.2671,
+          "amount_trend": 0.268,
           "flow_intensity": 0.2
         },
         "flow_weights": {
           "amount_trend": 0.7,
           "flow_intensity": 0.3
         },
-        "relative_return": 14.15,
-        "index_return": 3.63,
-        "benchmark_return": -10.52,
+        "relative_return": 15.16,
+        "index_return": 5.79,
+        "benchmark_return": -9.37,
+        "rs_lookback_days": 60
+      }
+    },
+    {
+      "code": "000300.SH",
+      "name": "沪深 300",
+      "etf": "510300",
+      "rank": 8,
+      "score": 0.3794,
+      "factors": {
+        "price_strength": 0.3812,
+        "flow": 0.3782
+      },
+      "attribution": {
+        "momentum_6m_return": -21.33,
+        "momentum_1m_return": 0.63,
+        "volatility_annual": 17.63,
+        "trend_breakdown": {
+          "price_vs_ma20": 0.3498,
+          "price_vs_ma60": 0.3393,
+          "ma20_vs_ma60": 0.4255,
+          "ma20_slope": 0.5071
+        },
+        "trend_weights": {
+          "price_vs_ma20": 0.4,
+          "price_vs_ma60": 0.35,
+          "ma20_vs_ma60": 0.2,
+          "ma20_slope": 0.05
+        },
+        "price_vs_ma20": -2.4,
+        "price_vs_ma60": -3.86,
+        "ma20_above_ma60": false,
+        "ma20_vs_ma60": -1.49,
+        "ma20_slope_10d": 0.07,
+        "trend_overextension_penalty": 0.0,
+        "value_percentile": 0.79,
+        "value_assessment": "低估",
+        "current_pe": null,
+        "flow_breakdown": {
+          "amount_trend": 0.3474,
+          "flow_intensity": 0.45
+        },
+        "flow_weights": {
+          "amount_trend": 0.7,
+          "flow_intensity": 0.3
+        },
+        "relative_return": -0.57,
+        "index_return": -9.94,
+        "benchmark_return": -9.37,
+        "rs_lookback_days": 60
+      }
+    },
+    {
+      "code": "000933.CSI",
+      "name": "医药指数",
+      "etf": "512010",
+      "rank": 9,
+      "score": 0.3708,
+      "factors": {
+        "price_strength": 0.5605,
+        "flow": 0.2363
+      },
+      "attribution": {
+        "momentum_6m_return": 12.73,
+        "momentum_1m_return": 1.72,
+        "volatility_annual": 23.76,
+        "trend_breakdown": {
+          "price_vs_ma20": 0.4327,
+          "price_vs_ma60": 0.4978,
+          "ma20_vs_ma60": 0.5518,
+          "ma20_slope": 0.5759
+        },
+        "trend_weights": {
+          "price_vs_ma20": 0.4,
+          "price_vs_ma60": 0.35,
+          "ma20_vs_ma60": 0.2,
+          "ma20_slope": 0.05
+        },
+        "price_vs_ma20": -1.08,
+        "price_vs_ma60": -0.05,
+        "ma20_above_ma60": true,
+        "ma20_vs_ma60": 1.04,
+        "ma20_slope_10d": 0.76,
+        "trend_overextension_penalty": 0.0,
+        "value_percentile": 64.29,
+        "value_assessment": "合理",
+        "current_pe": null,
+        "flow_breakdown": {
+          "amount_trend": 0.2519,
+          "flow_intensity": 0.2
+        },
+        "flow_weights": {
+          "amount_trend": 0.7,
+          "flow_intensity": 0.3
+        },
+        "relative_return": 10.7,
+        "index_return": 1.33,
+        "benchmark_return": -9.37,
         "rs_lookback_days": 60
       }
     },
@@ -446,20 +446,20 @@
       "name": "军工指数",
       "etf": "512660",
       "rank": 10,
-      "score": 0.3693,
+      "score": 0.3381,
       "factors": {
-        "price_strength": 0.3361,
-        "flow": 0.3928
+        "price_strength": 0.3229,
+        "flow": 0.3488
       },
       "attribution": {
-        "momentum_6m_return": -25.57,
-        "momentum_1m_return": 6.35,
-        "volatility_annual": 29.65,
+        "momentum_6m_return": -27.22,
+        "momentum_1m_return": 6.51,
+        "volatility_annual": 29.63,
         "trend_breakdown": {
-          "price_vs_ma20": 0.3672,
-          "price_vs_ma60": 0.2538,
-          "ma20_vs_ma60": 0.3066,
-          "ma20_slope": 0.6311
+          "price_vs_ma20": 0.32,
+          "price_vs_ma60": 0.2331,
+          "ma20_vs_ma60": 0.3185,
+          "ma20_slope": 0.6483
         },
         "trend_weights": {
           "price_vs_ma20": 0.4,
@@ -467,26 +467,26 @@
           "ma20_vs_ma60": 0.2,
           "ma20_slope": 0.05
         },
-        "price_vs_ma20": -2.12,
-        "price_vs_ma60": -5.91,
+        "price_vs_ma20": -2.88,
+        "price_vs_ma60": -6.41,
         "ma20_above_ma60": false,
-        "ma20_vs_ma60": -3.87,
-        "ma20_slope_10d": 1.31,
+        "ma20_vs_ma60": -3.63,
+        "ma20_slope_10d": 1.48,
         "trend_overextension_penalty": 0.0,
-        "value_percentile": 3.17,
+        "value_percentile": 1.98,
         "value_assessment": "低估",
         "current_pe": null,
         "flow_breakdown": {
-          "amount_trend": 0.3683,
-          "flow_intensity": 0.45
+          "amount_trend": 0.3269,
+          "flow_intensity": 0.4
         },
         "flow_weights": {
           "amount_trend": 0.7,
           "flow_intensity": 0.3
         },
-        "relative_return": -6.04,
-        "index_return": -16.56,
-        "benchmark_return": -10.52,
+        "relative_return": -5.57,
+        "index_return": -14.94,
+        "benchmark_return": -9.37,
         "rs_lookback_days": 60
       }
     },
@@ -495,20 +495,20 @@
       "name": "半导体指数",
       "etf": "512480",
       "rank": 11,
-      "score": 0.3647,
+      "score": 0.3266,
       "factors": {
-        "price_strength": 0.2224,
-        "flow": 0.4657
+        "price_strength": 0.1695,
+        "flow": 0.438
       },
       "attribution": {
-        "momentum_6m_return": -40.84,
-        "momentum_1m_return": 7.37,
-        "volatility_annual": 40.09,
+        "momentum_6m_return": -49.6,
+        "momentum_1m_return": 5.87,
+        "volatility_annual": 40.1,
         "trend_breakdown": {
-          "price_vs_ma20": 0.073,
-          "price_vs_ma60": 0.1972,
-          "ma20_vs_ma60": 0.4767,
-          "ma20_slope": 0.7469
+          "price_vs_ma20": 0.0,
+          "price_vs_ma60": 0.0967,
+          "ma20_vs_ma60": 0.4952,
+          "ma20_slope": 0.7137
         },
         "trend_weights": {
           "price_vs_ma20": 0.4,
@@ -516,75 +516,26 @@
           "ma20_vs_ma60": 0.2,
           "ma20_slope": 0.05
         },
-        "price_vs_ma20": -6.83,
-        "price_vs_ma60": -7.27,
+        "price_vs_ma20": -9.59,
+        "price_vs_ma60": -9.68,
         "ma20_above_ma60": false,
-        "ma20_vs_ma60": -0.47,
-        "ma20_slope_10d": 2.47,
+        "ma20_vs_ma60": -0.1,
+        "ma20_slope_10d": 2.14,
         "trend_overextension_penalty": 0.0,
-        "value_percentile": 14.29,
+        "value_percentile": 10.71,
         "value_assessment": "低估",
         "current_pe": null,
         "flow_breakdown": {
-          "amount_trend": 0.4724,
-          "flow_intensity": 0.45
+          "amount_trend": 0.4543,
+          "flow_intensity": 0.4
         },
         "flow_weights": {
           "amount_trend": 0.7,
           "flow_intensity": 0.3
         },
-        "relative_return": -15.97,
-        "index_return": -26.49,
-        "benchmark_return": -10.52,
-        "rs_lookback_days": 60
-      }
-    },
-    {
-      "code": "000852.SH",
-      "name": "中证 1000",
-      "etf": "512100",
-      "rank": 12,
-      "score": 0.3637,
-      "factors": {
-        "price_strength": 0.3251,
-        "flow": 0.391
-      },
-      "attribution": {
-        "momentum_6m_return": -31.83,
-        "momentum_1m_return": 10.03,
-        "volatility_annual": 26.44,
-        "trend_breakdown": {
-          "price_vs_ma20": 0.4141,
-          "price_vs_ma60": 0.2865,
-          "ma20_vs_ma60": 0.3098,
-          "ma20_slope": 0.7266
-        },
-        "trend_weights": {
-          "price_vs_ma20": 0.4,
-          "price_vs_ma60": 0.35,
-          "ma20_vs_ma60": 0.2,
-          "ma20_slope": 0.05
-        },
-        "price_vs_ma20": -1.37,
-        "price_vs_ma60": -5.12,
-        "ma20_above_ma60": false,
-        "ma20_vs_ma60": -3.8,
-        "ma20_slope_10d": 2.27,
-        "trend_overextension_penalty": 0.0,
-        "value_percentile": 4.37,
-        "value_assessment": "低估",
-        "current_pe": null,
-        "flow_breakdown": {
-          "amount_trend": 0.3229,
-          "flow_intensity": 0.55
-        },
-        "flow_weights": {
-          "amount_trend": 0.7,
-          "flow_intensity": 0.3
-        },
-        "relative_return": -9.16,
-        "index_return": -19.68,
-        "benchmark_return": -10.52,
+        "relative_return": -16.35,
+        "index_return": -25.71,
+        "benchmark_return": -9.37,
         "rs_lookback_days": 60
       }
     },
@@ -592,21 +543,21 @@
       "code": "000688.SH",
       "name": "科创 50",
       "etf": "588000",
-      "rank": 13,
-      "score": 0.3456,
+      "rank": 12,
+      "score": 0.2926,
       "factors": {
-        "price_strength": 0.2903,
-        "flow": 0.3848
+        "price_strength": 0.2491,
+        "flow": 0.3235
       },
       "attribution": {
-        "momentum_6m_return": -33.62,
-        "momentum_1m_return": 8.13,
-        "volatility_annual": 37.48,
+        "momentum_6m_return": -39.25,
+        "momentum_1m_return": 7.78,
+        "volatility_annual": 37.47,
         "trend_breakdown": {
-          "price_vs_ma20": 0.1138,
-          "price_vs_ma60": 0.3067,
-          "ma20_vs_ma60": 0.5821,
-          "ma20_slope": 0.8349
+          "price_vs_ma20": 0.0232,
+          "price_vs_ma60": 0.2452,
+          "ma20_vs_ma60": 0.5819,
+          "ma20_slope": 0.7577
         },
         "trend_weights": {
           "price_vs_ma20": 0.4,
@@ -614,26 +565,26 @@
           "ma20_vs_ma60": 0.2,
           "ma20_slope": 0.05
         },
-        "price_vs_ma20": -6.18,
-        "price_vs_ma60": -4.64,
+        "price_vs_ma20": -7.63,
+        "price_vs_ma60": -6.12,
         "ma20_above_ma60": true,
         "ma20_vs_ma60": 1.64,
-        "ma20_slope_10d": 3.35,
+        "ma20_slope_10d": 2.58,
         "trend_overextension_penalty": 0.0,
-        "value_percentile": 7.94,
+        "value_percentile": 3.97,
         "value_assessment": "低估",
         "current_pe": null,
         "flow_breakdown": {
-          "amount_trend": 0.3568,
-          "flow_intensity": 0.45
+          "amount_trend": 0.2907,
+          "flow_intensity": 0.4
         },
         "flow_weights": {
           "amount_trend": 0.7,
           "flow_intensity": 0.3
         },
-        "relative_return": -11.49,
-        "index_return": -22.01,
-        "benchmark_return": -10.52,
+        "relative_return": -10.96,
+        "index_return": -20.33,
+        "benchmark_return": -9.37,
         "rs_lookback_days": 60
       }
     },
@@ -641,21 +592,21 @@
       "code": "000993.CSI",
       "name": "科技指数",
       "etf": "515000",
-      "rank": 14,
-      "score": 0.3317,
+      "rank": 13,
+      "score": 0.2914,
       "factors": {
-        "price_strength": 0.1573,
-        "flow": 0.4554
+        "price_strength": 0.1312,
+        "flow": 0.4051
       },
       "attribution": {
-        "momentum_6m_return": -49.91,
-        "momentum_1m_return": 5.23,
-        "volatility_annual": 33.47,
+        "momentum_6m_return": -55.98,
+        "momentum_1m_return": 3.79,
+        "volatility_annual": 33.48,
         "trend_breakdown": {
-          "price_vs_ma20": 0.1066,
-          "price_vs_ma60": 0.0745,
-          "ma20_vs_ma60": 0.2909,
-          "ma20_slope": 0.7206
+          "price_vs_ma20": 0.0,
+          "price_vs_ma60": 0.01,
+          "ma20_vs_ma60": 0.3077,
+          "ma20_slope": 0.688
         },
         "trend_weights": {
           "price_vs_ma20": 0.4,
@@ -663,26 +614,75 @@
           "ma20_vs_ma60": 0.2,
           "ma20_slope": 0.05
         },
-        "price_vs_ma20": -6.29,
-        "price_vs_ma60": -10.21,
+        "price_vs_ma20": -8.23,
+        "price_vs_ma60": -11.76,
         "ma20_above_ma60": false,
-        "ma20_vs_ma60": -4.18,
-        "ma20_slope_10d": 2.21,
+        "ma20_vs_ma60": -3.85,
+        "ma20_slope_10d": 1.88,
         "trend_overextension_penalty": 0.0,
-        "value_percentile": 1.98,
+        "value_percentile": 0.79,
         "value_assessment": "低估",
         "current_pe": null,
         "flow_breakdown": {
-          "amount_trend": 0.4363,
+          "amount_trend": 0.3859,
+          "flow_intensity": 0.45
+        },
+        "flow_weights": {
+          "amount_trend": 0.7,
+          "flow_intensity": 0.3
+        },
+        "relative_return": -18.89,
+        "index_return": -28.26,
+        "benchmark_return": -9.37,
+        "rs_lookback_days": 60
+      }
+    },
+    {
+      "code": "000852.SH",
+      "name": "中证 1000",
+      "etf": "512100",
+      "rank": 14,
+      "score": 0.2827,
+      "factors": {
+        "price_strength": 0.2868,
+        "flow": 0.2798
+      },
+      "attribution": {
+        "momentum_6m_return": -35.06,
+        "momentum_1m_return": 8.19,
+        "volatility_annual": 26.44,
+        "trend_breakdown": {
+          "price_vs_ma20": 0.2921,
+          "price_vs_ma60": 0.2213,
+          "ma20_vs_ma60": 0.3261,
+          "ma20_slope": 0.7345
+        },
+        "trend_weights": {
+          "price_vs_ma20": 0.4,
+          "price_vs_ma60": 0.35,
+          "ma20_vs_ma60": 0.2,
+          "ma20_slope": 0.05
+        },
+        "price_vs_ma20": -3.33,
+        "price_vs_ma60": -6.69,
+        "ma20_above_ma60": false,
+        "ma20_vs_ma60": -3.48,
+        "ma20_slope_10d": 2.34,
+        "trend_overextension_penalty": 0.0,
+        "value_percentile": 2.38,
+        "value_assessment": "低估",
+        "current_pe": null,
+        "flow_breakdown": {
+          "amount_trend": 0.1855,
           "flow_intensity": 0.5
         },
         "flow_weights": {
           "amount_trend": 0.7,
           "flow_intensity": 0.3
         },
-        "relative_return": -19.49,
-        "index_return": -30.02,
-        "benchmark_return": -10.52,
+        "relative_return": -9.03,
+        "index_return": -18.4,
+        "benchmark_return": -9.37,
         "rs_lookback_days": 60
       }
     },
@@ -691,20 +691,20 @@
       "name": "中证 500",
       "etf": "510500",
       "rank": 15,
-      "score": 0.3261,
+      "score": 0.264,
       "factors": {
-        "price_strength": 0.3702,
-        "flow": 0.2948
+        "price_strength": 0.3434,
+        "flow": 0.2077
       },
       "attribution": {
-        "momentum_6m_return": -28.61,
-        "momentum_1m_return": 9.05,
+        "momentum_6m_return": -31.81,
+        "momentum_1m_return": 8.36,
         "volatility_annual": 23.99,
         "trend_breakdown": {
-          "price_vs_ma20": 0.4156,
-          "price_vs_ma60": 0.378,
-          "ma20_vs_ma60": 0.42,
-          "ma20_slope": 0.7764
+          "price_vs_ma20": 0.339,
+          "price_vs_ma60": 0.3394,
+          "ma20_vs_ma60": 0.4344,
+          "ma20_slope": 0.7702
         },
         "trend_weights": {
           "price_vs_ma20": 0.4,
@@ -712,75 +712,26 @@
           "ma20_vs_ma60": 0.2,
           "ma20_slope": 0.05
         },
-        "price_vs_ma20": -1.35,
-        "price_vs_ma60": -2.93,
+        "price_vs_ma20": -2.58,
+        "price_vs_ma60": -3.85,
         "ma20_above_ma60": false,
-        "ma20_vs_ma60": -1.6,
-        "ma20_slope_10d": 2.76,
+        "ma20_vs_ma60": -1.31,
+        "ma20_slope_10d": 2.7,
         "trend_overextension_penalty": 0.0,
-        "value_percentile": 5.95,
+        "value_percentile": 3.97,
         "value_assessment": "低估",
         "current_pe": null,
         "flow_breakdown": {
-          "amount_trend": 0.2283,
-          "flow_intensity": 0.45
-        },
-        "flow_weights": {
-          "amount_trend": 0.7,
-          "flow_intensity": 0.3
-        },
-        "relative_return": -5.2,
-        "index_return": -15.73,
-        "benchmark_return": -10.52,
-        "rs_lookback_days": 60
-      }
-    },
-    {
-      "code": "399006.SZ",
-      "name": "创业板指",
-      "etf": "159915",
-      "rank": 16,
-      "score": 0.2877,
-      "factors": {
-        "price_strength": 0.1429,
-        "flow": 0.3904
-      },
-      "attribution": {
-        "momentum_6m_return": -57.4,
-        "momentum_1m_return": 3.5,
-        "volatility_annual": 34.32,
-        "trend_breakdown": {
-          "price_vs_ma20": 0.1812,
-          "price_vs_ma60": 0.0233,
-          "ma20_vs_ma60": 0.1659,
-          "ma20_slope": 0.5765
-        },
-        "trend_weights": {
-          "price_vs_ma20": 0.4,
-          "price_vs_ma60": 0.35,
-          "ma20_vs_ma60": 0.2,
-          "ma20_slope": 0.05
-        },
-        "price_vs_ma20": -5.1,
-        "price_vs_ma60": -11.44,
-        "ma20_above_ma60": false,
-        "ma20_vs_ma60": -6.68,
-        "ma20_slope_10d": 0.77,
-        "trend_overextension_penalty": 0.0,
-        "value_percentile": 1.59,
-        "value_assessment": "低估",
-        "current_pe": null,
-        "flow_breakdown": {
-          "amount_trend": 0.3863,
+          "amount_trend": 0.1253,
           "flow_intensity": 0.4
         },
         "flow_weights": {
           "amount_trend": 0.7,
           "flow_intensity": 0.3
         },
-        "relative_return": -21.39,
-        "index_return": -31.91,
-        "benchmark_return": -10.52,
+        "relative_return": -5.08,
+        "index_return": -14.45,
+        "benchmark_return": -9.37,
         "rs_lookback_days": 60
       }
     },
@@ -788,21 +739,21 @@
       "code": "399975.SZ",
       "name": "证券指数",
       "etf": "512000",
-      "rank": 17,
-      "score": 0.2847,
+      "rank": 16,
+      "score": 0.2461,
       "factors": {
-        "price_strength": 0.4051,
-        "flow": 0.1992
+        "price_strength": 0.4248,
+        "flow": 0.1193
       },
       "attribution": {
-        "momentum_6m_return": -15.6,
-        "momentum_1m_return": 0.24,
-        "volatility_annual": 26.9,
+        "momentum_6m_return": -13.49,
+        "momentum_1m_return": 1.77,
+        "volatility_annual": 26.89,
         "trend_breakdown": {
-          "price_vs_ma20": 0.3969,
-          "price_vs_ma60": 0.3339,
-          "ma20_vs_ma60": 0.3812,
-          "ma20_slope": 0.424
+          "price_vs_ma20": 0.4379,
+          "price_vs_ma60": 0.3575,
+          "ma20_vs_ma60": 0.3775,
+          "ma20_slope": 0.409
         },
         "trend_weights": {
           "price_vs_ma20": 0.4,
@@ -810,26 +761,75 @@
           "ma20_vs_ma60": 0.2,
           "ma20_slope": 0.05
         },
-        "price_vs_ma20": -1.65,
-        "price_vs_ma60": -3.99,
+        "price_vs_ma20": -0.99,
+        "price_vs_ma60": -3.42,
         "ma20_above_ma60": false,
-        "ma20_vs_ma60": -2.38,
-        "ma20_slope_10d": -0.76,
+        "ma20_vs_ma60": -2.45,
+        "ma20_slope_10d": -0.91,
         "trend_overextension_penalty": 0.0,
-        "value_percentile": 0.4,
+        "value_percentile": 1.59,
         "value_assessment": "低估",
         "current_pe": null,
         "flow_breakdown": {
-          "amount_trend": 0.1989,
-          "flow_intensity": 0.2
+          "amount_trend": 0.1061,
+          "flow_intensity": 0.15
         },
         "flow_weights": {
           "amount_trend": 0.7,
           "flow_intensity": 0.3
         },
-        "relative_return": 1.54,
-        "index_return": -8.98,
-        "benchmark_return": -10.52,
+        "relative_return": 2.84,
+        "index_return": -6.53,
+        "benchmark_return": -9.37,
+        "rs_lookback_days": 60
+      }
+    },
+    {
+      "code": "399006.SZ",
+      "name": "创业板指",
+      "etf": "159915",
+      "rank": 17,
+      "score": 0.24,
+      "factors": {
+        "price_strength": 0.1242,
+        "flow": 0.3221
+      },
+      "attribution": {
+        "momentum_6m_return": -60.71,
+        "momentum_1m_return": 0.51,
+        "volatility_annual": 34.32,
+        "trend_breakdown": {
+          "price_vs_ma20": 0.0849,
+          "price_vs_ma60": 0.0,
+          "ma20_vs_ma60": 0.1737,
+          "ma20_slope": 0.5425
+        },
+        "trend_weights": {
+          "price_vs_ma20": 0.4,
+          "price_vs_ma60": 0.35,
+          "ma20_vs_ma60": 0.2,
+          "ma20_slope": 0.05
+        },
+        "price_vs_ma20": -6.64,
+        "price_vs_ma60": -12.73,
+        "ma20_above_ma60": false,
+        "ma20_vs_ma60": -6.53,
+        "ma20_slope_10d": 0.42,
+        "trend_overextension_penalty": 0.0,
+        "value_percentile": 0.4,
+        "value_assessment": "低估",
+        "current_pe": null,
+        "flow_breakdown": {
+          "amount_trend": 0.3101,
+          "flow_intensity": 0.35
+        },
+        "flow_weights": {
+          "amount_trend": 0.7,
+          "flow_intensity": 0.3
+        },
+        "relative_return": -20.8,
+        "index_return": -30.17,
+        "benchmark_return": -9.37,
         "rs_lookback_days": 60
       }
     },
@@ -838,20 +838,20 @@
       "name": "新能源指数",
       "etf": "516160",
       "rank": 18,
-      "score": 0.203,
+      "score": 0.1791,
       "factors": {
-        "price_strength": 0.2293,
-        "flow": 0.1843
+        "price_strength": 0.218,
+        "flow": 0.1515
       },
       "attribution": {
-        "momentum_6m_return": -47.7,
-        "momentum_1m_return": 2.0,
-        "volatility_annual": 29.43,
+        "momentum_6m_return": -49.41,
+        "momentum_1m_return": 2.35,
+        "volatility_annual": 29.42,
         "trend_breakdown": {
-          "price_vs_ma20": 0.3474,
-          "price_vs_ma60": 0.1531,
-          "ma20_vs_ma60": 0.1985,
-          "ma20_slope": 0.4082
+          "price_vs_ma20": 0.3114,
+          "price_vs_ma60": 0.1368,
+          "ma20_vs_ma60": 0.2062,
+          "ma20_slope": 0.4218
         },
         "trend_weights": {
           "price_vs_ma20": 0.4,
@@ -859,26 +859,26 @@
           "ma20_vs_ma60": 0.2,
           "ma20_slope": 0.05
         },
-        "price_vs_ma20": -2.44,
-        "price_vs_ma60": -8.33,
+        "price_vs_ma20": -3.02,
+        "price_vs_ma60": -8.72,
         "ma20_above_ma60": false,
-        "ma20_vs_ma60": -6.03,
-        "ma20_slope_10d": -0.92,
+        "ma20_vs_ma60": -5.88,
+        "ma20_slope_10d": -0.78,
         "trend_overextension_penalty": 0.0,
         "value_percentile": 0.79,
         "value_assessment": "低估",
         "current_pe": null,
         "flow_breakdown": {
-          "amount_trend": 0.1133,
-          "flow_intensity": 0.35
+          "amount_trend": 0.0879,
+          "flow_intensity": 0.3
         },
         "flow_weights": {
           "amount_trend": 0.7,
           "flow_intensity": 0.3
         },
-        "relative_return": -10.01,
-        "index_return": -20.53,
-        "benchmark_return": -10.52,
+        "relative_return": -9.57,
+        "index_return": -18.94,
+        "benchmark_return": -9.37,
         "rs_lookback_days": 60
       }
     },
@@ -887,20 +887,20 @@
       "name": "制造指数",
       "etf": "516880",
       "rank": 19,
-      "score": 0.1954,
+      "score": 0.1724,
       "factors": {
-        "price_strength": 0.2183,
-        "flow": 0.1791
+        "price_strength": 0.1918,
+        "flow": 0.1587
       },
       "attribution": {
-        "momentum_6m_return": -43.27,
-        "momentum_1m_return": 0.28,
-        "volatility_annual": 31.32,
+        "momentum_6m_return": -45.08,
+        "momentum_1m_return": -0.09,
+        "volatility_annual": 31.31,
         "trend_breakdown": {
-          "price_vs_ma20": 0.2511,
-          "price_vs_ma60": 0.1053,
-          "ma20_vs_ma60": 0.2141,
-          "ma20_slope": 0.441
+          "price_vs_ma20": 0.1712,
+          "price_vs_ma60": 0.0577,
+          "ma20_vs_ma60": 0.2174,
+          "ma20_slope": 0.4453
         },
         "trend_weights": {
           "price_vs_ma20": 0.4,
@@ -908,26 +908,26 @@
           "ma20_vs_ma60": 0.2,
           "ma20_slope": 0.05
         },
-        "price_vs_ma20": -3.98,
-        "price_vs_ma60": -9.47,
+        "price_vs_ma20": -5.26,
+        "price_vs_ma60": -10.62,
         "ma20_above_ma60": false,
-        "ma20_vs_ma60": -5.72,
-        "ma20_slope_10d": -0.59,
+        "ma20_vs_ma60": -5.65,
+        "ma20_slope_10d": -0.55,
         "trend_overextension_penalty": 0.0,
-        "value_percentile": 0.4,
+        "value_percentile": 0.0,
         "value_assessment": "低估",
         "current_pe": null,
         "flow_breakdown": {
-          "amount_trend": 0.1702,
-          "flow_intensity": 0.2
+          "amount_trend": 0.1624,
+          "flow_intensity": 0.15
         },
         "flow_weights": {
           "amount_trend": 0.7,
           "flow_intensity": 0.3
         },
-        "relative_return": -10.6,
-        "index_return": -21.12,
-        "benchmark_return": -10.52,
+        "relative_return": -10.85,
+        "index_return": -20.21,
+        "benchmark_return": -9.37,
         "rs_lookback_days": 60
       }
     }
@@ -939,18 +939,18 @@
     "selected_codes": [
       "399997.SZ",
       "000932.CSI",
-      "399965.SZ",
       "399990.SZ",
-      "000922.CSI"
+      "000922.CSI",
+      "399965.SZ"
     ],
     "hold_range_codes": [
       "399997.SZ",
       "000932.CSI",
-      "399965.SZ",
       "399990.SZ",
       "000922.CSI",
+      "399965.SZ",
       "399986.SZ",
-      "000300.SH"
+      "000992.CSI"
     ],
     "signals": [
       {
@@ -978,7 +978,7 @@
       {
         "code": "399997.SZ",
         "rank": 1,
-        "score": 0.7082,
+        "score": 0.7461,
         "name": "白酒指数",
         "etf": "512690",
         "strongest_factors": [
@@ -992,7 +992,7 @@
       {
         "code": "000932.CSI",
         "rank": 2,
-        "score": 0.5973,
+        "score": 0.6585,
         "name": "消费指数",
         "etf": "159928",
         "strongest_factors": [
@@ -1004,23 +1004,9 @@
         ]
       },
       {
-        "code": "399965.SZ",
-        "rank": 3,
-        "score": 0.4526,
-        "name": "恒生指数",
-        "etf": "159920",
-        "strongest_factors": [
-          "price_strength",
-          "flow"
-        ],
-        "weakest_factors": [
-          "flow"
-        ]
-      },
-      {
         "code": "399990.SZ",
-        "rank": 4,
-        "score": 0.4502,
+        "rank": 3,
+        "score": 0.4457,
         "name": "煤炭指数",
         "etf": "515220",
         "strongest_factors": [
@@ -1033,10 +1019,24 @@
       },
       {
         "code": "000922.CSI",
-        "rank": 5,
-        "score": 0.4363,
+        "rank": 4,
+        "score": 0.4309,
         "name": "红利指数",
         "etf": "510880",
+        "strongest_factors": [
+          "price_strength",
+          "flow"
+        ],
+        "weakest_factors": [
+          "flow"
+        ]
+      },
+      {
+        "code": "399965.SZ",
+        "rank": 5,
+        "score": 0.4256,
+        "name": "恒生指数",
+        "etf": "159920",
         "strongest_factors": [
           "price_strength",
           "flow"
@@ -1053,7 +1053,7 @@
       "available_count": 19,
       "expected_count": 19,
       "stale_codes": [],
-      "latest_trade_date": "2026-12-24"
+      "latest_trade_date": "2026-12-25"
     },
     "northbound": {
       "status": "missing",
@@ -1185,10 +1185,10 @@
     ]
   },
   "strategy_summary": {
-    "updated_at": "2026-12-24 23:24",
+    "updated_at": "2026-12-25 23:23",
     "decision": {
-      "headline": "本周主结论：白酒指数、消费指数、恒生指数 为当前优先观察方向。",
-      "execution_message": "当前建议执行 4 个动作，优先关注 白酒指数、消费指数、恒生指数。",
+      "headline": "本周主结论：白酒指数、消费指数、煤炭指数 为当前优先观察方向。",
+      "execution_message": "当前建议执行 4 个动作，优先关注 白酒指数、消费指数、煤炭指数。",
       "action": "继续研究，不建议单独实盘"
     },
     "data_health": {
@@ -1224,9 +1224,9 @@
         "动态权重未优于固定权重，不应将其解读为已验证的 regime 模型"
       ],
       "metrics": {
-        "research_annual_return": 0.1111,
-        "research_max_drawdown": -0.2789,
-        "research_sharpe": 0.6,
+        "research_annual_return": 0.1062,
+        "research_max_drawdown": -0.2855,
+        "research_sharpe": 0.58,
         "fixed_annual_return": 0.0,
         "dynamic_annual_return": 0.0,
         "oos_best_name": "",
@@ -1248,22 +1248,22 @@
     "performance": {
       "recent_backtest": {
         "initial_capital": 1000000.0,
-        "final_value": 1368677.31,
-        "total_return": 0.3687,
-        "annual_return": 0.1111,
-        "max_drawdown": -0.2789,
-        "max_drawdown_date": "2026-12-23",
-        "sharpe_ratio": 0.6,
-        "trading_days": 722,
+        "final_value": 1351117.05,
+        "total_return": 0.3511,
+        "annual_return": 0.1062,
+        "max_drawdown": -0.2855,
+        "max_drawdown_date": "2026-12-25",
+        "sharpe_ratio": 0.58,
+        "trading_days": 723,
         "period": {
           "start": "2024-01-02",
-          "end": "2026-12-24"
+          "end": "2026-12-25"
         }
       },
       "research": {
-        "research_annual_return": 0.1111,
-        "research_max_drawdown": -0.2789,
-        "research_sharpe": 0.6,
+        "research_annual_return": 0.1062,
+        "research_max_drawdown": -0.2855,
+        "research_sharpe": 0.58,
         "fixed_annual_return": 0.0,
         "dynamic_annual_return": 0.0,
         "oos_best_name": "",
@@ -1280,15 +1280,15 @@
     ]
   },
   "metadata": {
-    "generated_at": "2026-12-24 23:24",
+    "generated_at": "2026-12-25 23:23",
     "strategy_signature": "48b120cd4234d5012f61b605b5b2da386f3f2e163ca5705a44eb98d9cd05f3da",
     "backtest": {
       "schema_version": 1,
       "source": "scripts/backtest_baostock.py",
-      "generated_at": "2026-12-24 23:24:18",
+      "generated_at": "2026-12-25 23:23:14",
       "git": {
-        "commit": "94cd3f58b47e5f573a8d960a011bc4b779330b04",
-        "commit_short": "94cd3f58",
+        "commit": "a64cf988225ed68f2c70a6b5e8061b697a3ecf67",
+        "commit_short": "a64cf988",
         "branch": "main",
         "dirty": true
       },
@@ -1362,19 +1362,19 @@
       "scoring_mode": "fixed",
       "requested_period": {
         "start": "20240101",
-        "end": "20261224"
+        "end": "20261225"
       },
       "actual_period": {
         "start": "2024-01-02",
-        "end": "2026-12-24"
+        "end": "2026-12-25"
       },
-      "trading_days": 722,
+      "trading_days": 723,
       "summary": {
-        "final_value": 1368677.31,
-        "total_return": 0.368677,
-        "annual_return": 0.111138,
-        "max_drawdown": -0.278868,
-        "sharpe": 0.597439
+        "final_value": 1351117.05,
+        "total_return": 0.351117,
+        "annual_return": 0.106228,
+        "max_drawdown": -0.285508,
+        "sharpe": 0.576874
       }
     }
   },
@@ -1398,5 +1398,5 @@
     "lookback_pe": 2520,
     "momentum_window": 126
   },
-  "update_time": "2026-12-24 23:24"
+  "update_time": "2026-12-25 23:23"
 }
