@@ -7,10 +7,6 @@ stop_loss:
   trailing: 0.08
   cooldown_days: 5
 
-telegram:
-  enabled: true
-  bot_token: "${TELEGRAM_BOT_TOKEN}"
-  chat_id: "343221796"
 
 data:
   source: "akshare_sina"
