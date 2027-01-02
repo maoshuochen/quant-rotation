@@ -1180,7 +1180,7 @@
     ]
   },
   "strategy_summary": {
-    "updated_at": "2027-01-01 00:13",
+    "updated_at": "2027-01-02 00:32",
     "decision": {
       "headline": "本周主结论：消费指数、白酒指数、沪深 300 为当前优先观察方向。",
       "execution_message": "当前建议执行 3 个动作，优先关注 消费指数、白酒指数、沪深 300。",
@@ -1275,15 +1275,15 @@
     ]
   },
   "metadata": {
-    "generated_at": "2027-01-01 00:13",
+    "generated_at": "2027-01-02 00:32",
     "strategy_signature": "48b120cd4234d5012f61b605b5b2da386f3f2e163ca5705a44eb98d9cd05f3da",
     "backtest": {
       "schema_version": 1,
       "source": "scripts/backtest_baostock.py",
-      "generated_at": "2027-01-01 00:13:05",
+      "generated_at": "2027-01-02 00:32:50",
       "git": {
-        "commit": "e1d0f066af1f3562a683262f56c9664ce725bd53",
-        "commit_short": "e1d0f066",
+        "commit": "ae9a28e3ed55e73c1e3cfd5f20b5f7c6ac5c44d8",
+        "commit_short": "ae9a28e3",
         "branch": "main",
         "dirty": true
       },
@@ -1357,7 +1357,7 @@
       "scoring_mode": "fixed",
       "requested_period": {
         "start": "20240101",
-        "end": "20270101"
+        "end": "20270102"
       },
       "actual_period": {
         "start": "2024-01-02",
@@ -1393,5 +1393,5 @@
     "lookback_pe": 2520,
     "momentum_window": 126
   },
-  "update_time": "2027-01-01 00:13"
+  "update_time": "2027-01-02 00:32"
 }
