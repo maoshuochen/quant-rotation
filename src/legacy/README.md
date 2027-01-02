@@ -6,7 +6,6 @@
 
 - `factor_engine.py`
 - `fundamental_data.py`
-- `notifier.py`
 - `visualizer.py`
 
 如果后续确认不再需要，可以继续从这里做二次清理。
